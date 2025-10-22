@@ -1,0 +1,23 @@
+[project]
+name = "ApiMusica"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Miguel00Roza", email = "miguelroza13@gmail.com"},
+]
+dependencies = ["django>=5.2.7", "django-colorfield>=0.14.0", "djangorestframework>=3.16.1"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.scripts]
+dev = "python manage.py runserver"
+createsuperuser = "python manage.py createsuperuser"
+pre_migrate = "python manage.py makemigrations"
+migrate = "python manage.py migrate"
+shell = "python manage.py shell"
+test = "python manage.py test"
